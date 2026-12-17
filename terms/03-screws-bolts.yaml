@@ -1,0 +1,160 @@
+# Screws & Bolts: sheet 03. Edit name, aka or definition. Keep the id. See CONTRIBUTING.md.
+sheet: Screws & Bolts
+sections:
+  - title: Screw heads
+    terms:
+      - id: S-01
+        name: Socket head cap screw
+        aka: aka SHCS
+        definition: A tall cylindrical head with a hex socket. The standard machine-shop screw, made to sit in a counterbore.
+      - id: S-02
+        name: Button head
+        aka: aka BHCS
+        definition: A low, domed head with a hex socket. Gives a clean, low profile where full cap-screw strength isn’t needed.
+      - id: S-03
+        name: Flat head
+        aka: aka countersunk, FHCS
+        definition: "A cone-shaped head that sits flush in a countersink: 82° on inch screws, 90° on metric."
+      - id: S-04
+        name: Pan head
+        definition: A slightly rounded, flat-topped head with a wide bearing face. Common in sheet metal and electronics.
+      - id: S-05
+        name: Fillister head
+        aka: cheese head is the flat-topped version
+        definition: A tall, narrow head with a domed top. The extra depth gives a deeper slot, and it fits a small counterbore.
+      - id: S-06
+        name: Truss head
+        aka: aka mushroom head
+        definition: An extra-wide, low domed head that spreads load over thin or soft material.
+      - id: S-07
+        name: Oval head
+        aka: aka raised countersunk
+        definition: A countersunk head with a low dome on top, for a finished look on hardware and trim.
+      - id: S-08
+        name: Set screw
+        aka: aka grub screw; in the UK, a fully threaded hex screw
+        definition: A headless screw that sits inside a threaded hole and presses on a shaft to lock a collar, gear or pulley.
+  - title: Bolts & studs
+    terms:
+      - id: S-09
+        name: Hex bolt
+        aka: aka hex cap screw
+        definition: A six-sided head turned with a wrench. Called a cap screw when it threads into a tapped hole rather than a nut.
+      - id: S-10
+        name: Flange bolt
+        definition: A hex head with a built-in washer face that spreads the load. Often serrated underneath to resist loosening.
+      - id: S-11
+        name: Shoulder bolt
+        aka: aka stripper bolt
+        definition: A precision-ground plain shoulder that works as a pivot or locating pin, with a short thread at the end.
+      - id: S-12
+        name: Carriage bolt
+        aka: aka coach bolt (UK)
+        definition: A domed head over a square neck that bites into wood, so the bolt can’t spin while the nut is tightened.
+      - id: S-13
+        name: Stud
+        aka: aka double-end stud
+        definition: Threaded at both ends with a plain middle. One end goes in a tapped hole, the other takes a nut.
+      - id: S-14
+        name: Threaded rod
+        aka: aka all-thread, studding (UK)
+        definition: Rod threaded along its whole length, cut to size for hangers, long clamps or custom studs.
+      - id: S-15
+        name: U-bolt
+        definition: A U-shaped bolt threaded at both ends, for clamping a pipe or round tube to a flat surface.
+      - id: S-16
+        name: Eye bolt
+        definition: A bolt with a loop for a head, used as a lifting or rigging point. Shouldered ones take angled loads.
+  - title: Wood & sheet metal screws
+    terms:
+      - id: S-17
+        name: Wood screw
+        definition: A tapered shank with coarse threads and a sharp point that cuts its own thread in wood. Usually flat-headed.
+      - id: S-18
+        name: Drywall screw
+        aka: aka bugle head
+        definition: A curved, trumpet-shaped head that dimples the paper without tearing it. Hard and brittle, so not for structural loads.
+      - id: S-19
+        name: Lag screw
+        aka: aka lag bolt, coach screw (UK)
+        definition: A heavy hex-head wood screw driven with a wrench, for framing, ledgers and other heavy loads.
+      - id: S-20
+        name: Hanger bolt
+        definition: "No head: wood-screw thread on one end and machine thread on the other. Holds table legs and hung fixtures."
+      - id: S-21
+        name: Pocket-hole screw
+        definition: A screw with a flat washer head that bears on the flat bottom of a pocket hole without splitting it. Self-tapping tip.
+      - id: S-22
+        name: Trim screw
+        definition: A screw with a head barely wider than the shank. Used where a finish nail would go, then filled and hidden.
+      - id: S-23
+        name: Self-tapping screw
+        aka: includes sheet metal screws
+        definition: A pointed screw that forms or cuts its own thread in sheet metal or plastic.
+      - id: S-24
+        name: Self-drilling screw
+        aka: aka Tek screw
+        definition: A drill point cuts its own hole before the threads engage. Common for metal roofing and framing.
+  - title: Special screws & nails
+    terms:
+      - id: S-25
+        name: Thumb screw
+        definition: A screw with a large knurled or winged head, turned by hand for adjustments and access panels.
+      - id: S-26
+        name: Captive screw
+        aka: aka captive panel screw
+        definition: Held in a panel by a retainer, so it can’t fall out once loosened. Used on equipment covers.
+      - id: S-27
+        name: Sems screw
+        definition: A screw with a lock or flat washer pre-assembled under the head, so the washer can’t get lost.
+      - id: S-28
+        name: Chicago screw
+        aka: aka binding post
+        definition: A flat-headed barrel nut and a flat-headed screw that thread together through leather, binders or layered parts.
+      - id: S-29
+        name: Common nail
+        definition: A thick shank and a wide flat head, for framing and rough construction. Sized by pennyweight, e.g. 16d.
+      - id: S-30
+        name: Ring-shank nail
+        aka: aka annular nail
+        definition: Rings along the shank lock into the wood fibers, so the nail is very hard to pull. Used for decking and subfloors.
+      - id: S-31
+        name: Finish nail
+        definition: A slim nail with a small cupped head, set below the surface with a nail set and filled.
+      - id: S-32
+        name: Brad
+        aka: aka brad nail
+        definition: A very thin nail with a tiny head, usually 18-gauge and fired from a gun, for trim and molding.
+  - title: Drives
+    terms:
+      - id: S-33
+        name: Slotted
+        definition: A single straight slot. The oldest drive, and the driver slips out easily under load.
+      - id: S-34
+        name: Cross recess
+        aka: aka Phillips
+        definition: A cross-shaped recess with tapered sides. The driver tends to cam out, or slip, when pushed too hard.
+      - id: S-35
+        name: Cross recess, type Z
+        aka: aka Pozidriv, PZ
+        definition: Parallel flanks and small ticks between the arms. Takes a PZ bit; a plain cross-recess bit will slip.
+      - id: S-36
+        name: Hexalobular
+        aka: aka Torx, star, six-lobe
+        definition: A six-lobed star that transmits high torque with almost no cam-out. Sized T10, T25 and so on.
+      - id: S-37
+        name: Hex socket
+        aka: aka Allen
+        definition: A six-sided socket turned with a hex key. Standard on socket head cap screws and set screws.
+      - id: S-38
+        name: Square
+        aka: aka Robertson
+        definition: A square recess with slightly tapered sides that holds the screw on the bit. Popular in Canada and in woodworking.
+      - id: S-39
+        name: Pin hexalobular
+        aka: aka security or tamper-resistant Torx
+        definition: A six-lobed recess with a pin in the center, so a standard bit won’t fit.
+      - id: S-40
+        name: Spanner
+        aka: aka snake-eye
+        definition: Two round holes driven with a forked bit. Used on public fixtures to discourage tampering.

@@ -1,0 +1,8 @@
+{
+  "name": "features-and-joints-terms",
+  "private": true,
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "scripts": { "check": "node tools/check.mjs" },
+  "dependencies": { "yaml": "2.8.1" }
+}

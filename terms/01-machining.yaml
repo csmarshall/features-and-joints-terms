@@ -1,0 +1,189 @@
+# Machining: sheet 01. Edit name, aka or definition. Keep the id. See CONTRIBUTING.md.
+sheet: Machining
+sections:
+  - terms:
+      - id: M-01
+        name: Chamfer
+        definition: An angled cut across a corner, usually 45°. Breaks sharp edges and eases assembly.
+      - id: M-02
+        name: Bevel
+        definition: An angled surface that runs the full thickness of an edge. A chamfer only clips the corner.
+      - id: M-03
+        name: Fillet
+        definition: A concave radius blending an inside corner. Reduces stress concentration.
+      - id: M-04
+        name: Round
+        aka: aka edge radius, edge break
+        definition: A convex radius on an outside edge. The outside counterpart to a fillet.
+      - id: M-05
+        name: Burr
+        definition: A thin, sharp ridge pushed up along a cut edge. Deburring removes it so parts fit and don’t cut fingers.
+      - id: M-06
+        name: Through hole
+        definition: Passes completely through the part. Called out as THRU on drawings.
+      - id: M-07
+        name: Clearance hole
+        definition: A hole slightly larger than the screw, so the threads pass freely and the head can clamp the part.
+      - id: M-08
+        name: Blind hole
+        definition: Stops at a set depth. A drilled one leaves a 118° cone from the drill point.
+      - id: M-09
+        name: Counterbore
+        definition: A flat-bottomed, stepped enlargement so a socket head cap screw sits flush or below. Symbol ⌴
+      - id: M-10
+        name: Countersink
+        definition: A conical enlargement for a flat-head screw, typically 82° (inch) or 90° (metric). Symbol ⌵
+      - id: M-11
+        name: Spotface
+        definition: A very shallow counterbore that cuts a flat seat on a rough or curved surface. Symbol SF
+      - id: M-12
+        name: Counterdrill
+        definition: A stepped enlargement made with a larger drill, leaving a conical shoulder instead of a flat one.
+      - id: M-13
+        name: Tapped hole
+        aka: aka threaded hole
+        definition: An internally threaded hole, cut with a tap after drilling to tap-drill size.
+      - id: M-14
+        name: Center hole
+        definition: A 60° conical hole in a shaft end that supports the part between lathe centers.
+      - id: M-15
+        name: Spot drill
+        definition: A shallow cone made with a stiff, short drill so a twist drill starts in the right place. Not the same tool as a center drill.
+      - id: M-16
+        name: Reamed hole
+        definition: A drilled hole finished with a reamer to a precise size and smooth wall, e.g. for dowel pins. Called out with a tolerance like H7.
+      - id: M-17
+        name: Broached hole
+        definition: A non-round hole (hex, square, spline, keyway) cut by pushing or pulling a toothed broach through a drilled hole.
+      - id: M-18
+        name: Bore
+        definition: An internal diameter enlarged with a boring bar for accurate size and position.
+      - id: M-19
+        name: Cross hole
+        definition: A hole drilled perpendicular through a shaft’s axis, often for a pin.
+      - id: M-20
+        name: Taper
+        definition: A gradual, uniform change in diameter along a length. Morse and R8 tool shanks are tapers.
+      - id: M-21
+        name: Shoulder
+        definition: An abrupt step between two diameters. Locates bearings, gears and pulleys axially.
+      - id: M-22
+        name: Undercut
+        aka: aka relief groove, thread relief
+        definition: A groove at a shoulder so a mating part seats fully and threads or grinding can run out. In molding, a shape that blocks release.
+      - id: M-23
+        name: Neck
+        definition: A length of reduced diameter between two larger sections, for clearance or to let a tool run out.
+      - id: M-24
+        name: Groove
+        aka: e.g. snap-ring groove, O-ring gland
+        definition: A narrow channel turned around a diameter to hold a retaining ring or seal.
+      - id: M-25
+        name: Face groove
+        aka: aka O-ring gland
+        definition: A ring-shaped channel cut into a flat face to hold an O-ring or gasket between two flanges.
+      - id: M-26
+        name: Pilot
+        definition: A short, smaller-diameter tip that guides a part or tool into a mating hole before the main diameter engages.
+      - id: M-27
+        name: Journal
+        definition: The part of a shaft that turns inside a bearing or bushing, ground to a close tolerance and fine finish.
+      - id: M-28
+        name: Collar
+        aka: aka shaft collar
+        definition: A ring clamped or set-screwed onto a shaft to locate parts or stop them sliding along it.
+      - id: M-29
+        name: Hub
+        definition: The thick center of a wheel, gear or pulley that fits on the shaft. Often drilled for a set screw or cut for a key.
+      - id: M-30
+        name: External thread
+        definition: A helical ridge on the outside of a shaft, cut with a die or single-point turned.
+      - id: M-31
+        name: Thread form
+        aka: crest, root, pitch
+        definition: Crest is the top of a thread, root the bottom, and pitch the distance between crests. Metric and inch flanks meet at 60°.
+      - id: M-32
+        name: Pipe thread
+        aka: aka NPT, BSPT
+        definition: A tapered thread that wedges tighter as it turns, so the joint can seal. The taper is 1 in 16, exaggerated here.
+      - id: M-33
+        name: Knurl
+        definition: A diamond or straight pattern pressed or cut into a surface for grip or a press fit.
+      - id: M-34
+        name: Keyway
+        aka: keyseat when it’s in the shaft, as shown
+        definition: A slot in a shaft or hub that holds a key to transmit torque.
+      - id: M-35
+        name: Parallel key
+        aka: aka square key
+        definition: A rectangular bar sitting half in the shaft and half in the hub, so the two turn together. Fits a keyway.
+      - id: M-36
+        name: Woodruff key
+        definition: A half-moon key in a matching curved pocket. It tilts to line itself up and can’t slide along the shaft.
+      - id: M-37
+        name: Spline
+        definition: Evenly spaced ridges along a shaft that mesh with matching grooves in a hub. Carries more torque than a single key.
+      - id: M-38
+        name: Gear teeth
+        aka: pitch, module, pressure angle
+        definition: Profiled teeth cut by hobbing or shaping. Size is given as diametral pitch (inch) or module (metric).
+      - id: M-39
+        name: Flat
+        aka: aka D-flat, wrench flat
+        definition: A plane milled on a round shaft for a set screw to bite on, or to stop rotation.
+      - id: M-40
+        name: Hex
+        definition: Six flats milled or broached on a part so a wrench can grip it. Sized across flats.
+      - id: M-41
+        name: Flange
+        definition: A projecting rim or collar used for bolting, locating, or stiffening.
+      - id: M-42
+        name: Boss
+        definition: A raised cylindrical pad, usually to add material around a hole or fastener.
+      - id: M-43
+        name: Rib
+        aka: aka web, gusset
+        definition: A thin wall that stiffens a part without adding much mass.
+      - id: M-44
+        name: Lug
+        aka: aka ear
+        definition: A projecting tab, usually with a hole, used to bolt, lift or pivot a part.
+      - id: M-45
+        name: Draft
+        definition: A slight taper on walls of cast, molded or forged parts so they release from the mold or die.
+      - id: M-46
+        name: Slot
+        definition: An elongated opening with rounded ends, cut by an end mill traveling in a line. Allows adjustment.
+      - id: M-47
+        name: Pocket
+        definition: A flat-floored recess milled into a face, closed on all sides. Inside corners carry the cutter radius.
+      - id: M-48
+        name: T-slot
+        definition: An inverted-T channel that captures bolt heads or nuts, as on a mill table.
+      - id: M-49
+        name: Dovetail
+        definition: An angled slot (female) and matching tongue (male) that lock together, as on lathe and mill ways.
+      - id: M-50
+        name: Step
+        aka: aka rabbet, ledge
+        definition: An L-shaped cut along an edge, open on two sides.
+      - id: M-51
+        name: Notch
+        definition: A V or square cut into an edge, used for locating, alignment marks, or clearance.
+      - id: M-52
+        name: Slit
+        aka: aka slitting cut
+        definition: A thin saw cut that lets a collar or bore flex, so a screw across it can clamp down on a shaft.
+      - id: M-53
+        name: Lightening hole
+        definition: A large hole cut where material isn’t needed, to save weight. Common in aircraft and race-car brackets.
+      - id: M-54
+        name: Dogbone
+        aka: aka corner relief
+        definition: Round cutouts at a pocket’s inside corners, so a square-cornered part can seat even though the cutter leaves rounded corners.
+      - id: M-55
+        name: Serrations
+        definition: Rows of fine, closely spaced teeth on a face or shaft, for grip or to lock parts at set angles.
+      - id: M-56
+        name: Land
+        definition: A narrow flat surface left between cut features, like the strip between two grooves or between the flutes of a drill.

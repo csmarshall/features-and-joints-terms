@@ -1,0 +1,173 @@
+# Product Design: sheet 06. Edit name, aka or definition. Keep the id. See CONTRIBUTING.md.
+sheet: Product Design
+sections:
+  - title: Molded part anatomy
+    terms:
+      - id: D-01
+        name: Parting line
+        aka: aka split line
+        definition: The seam where the two halves of the mold meet. It leaves a thin line on the part and sets which way the walls must slope.
+      - id: D-02
+        name: Wall thickness
+        aka: aka nominal wall
+        definition: The thickness of the plastic skin. Keeping it even all around helps the part fill and cool without warping or sinking.
+      - id: D-03
+        name: Gusset
+        definition: A small triangular web that braces a wall to the part next to it. It stiffens a corner without making the wall thicker.
+      - id: D-04
+        name: Corner radii
+        aka: aka concentric radii
+        definition: Rounded inside and outside corners that share one center, so the wall stays the same thickness around the bend.
+      - id: D-05
+        name: Sink mark
+        aka: aka sink
+        definition: A shallow dip on the face over a thick spot, such as a rib. The thick plastic cools last and pulls the surface in.
+      - id: D-06
+        name: Weld line
+        aka: aka knit line
+        definition: A faint line where two streams of plastic meet after flowing around a hole. It is weaker and shows on the surface.
+      - id: D-07
+        name: Flash
+        definition: A thin fin of plastic squeezed out between the mold halves. It means the mold is worn, or was not clamped tightly.
+      - id: D-08
+        name: Ejector pin mark
+        aka: aka ejector mark
+        definition: A small round dent or ring left where a pin pushed the part out of the mold. Designers keep it off the show face.
+  - title: Tooling
+    terms:
+      - id: D-09
+        name: Sprue
+        definition: The tapered channel from the machine nozzle into the mold. It widens toward the runner, so it pulls out cleanly.
+      - id: D-10
+        name: Runner
+        definition: The channel along the mold split that carries plastic from the sprue to the gate. It is cut away from the part afterward.
+      - id: D-11
+        name: Gate
+        definition: The small opening where plastic enters the part cavity. It is snapped or cut off and leaves a mark, so its place is chosen with care.
+      - id: D-12
+        name: Cavity
+        definition: The hollow in the mold that shapes the outside of the part. Its surface finish is copied onto the part.
+      - id: D-13
+        name: Core
+        definition: The block of steel that shapes the inside of the part. The plastic shrinks onto it, which is why inner walls need draft.
+      - id: D-14
+        name: Core pin
+        definition: A steel pin standing in the mold that leaves a hole in the part. Its end rests against the opposite mold half.
+      - id: D-15
+        name: Side action
+        aka: aka slide
+        definition: A block that slides sideways in the mold to form a hole or hook in the part wall, then pulls back so the part can open.
+      - id: D-16
+        name: Shut-off
+        definition: Where two steel faces touch to seal a hole through the part. A slight angle on the faces keeps them from wearing and leaking.
+  - title: Snaps and joining
+    terms:
+      - id: D-17
+        name: Cantilever snap
+        aka: aka snap hook
+        definition: A beam fixed at one end with a hook on the other. It bends out of the way as the parts close, then springs back behind the catch.
+      - id: D-18
+        name: Annular snap
+        aka: aka ring snap
+        definition: A ring-shaped bead that pops into a matching groove all the way around, as on a pen cap or bottle cap.
+      - id: D-19
+        name: Torsional snap
+        aka: aka torsion snap
+        definition: A lever that twists on a thin bar. Pressing the beam turns the hook end down and out of its catch.
+      - id: D-20
+        name: Screw boss
+        definition: A hollow post that takes a screw. Ribs tie it to the wall, so the boss stays thin and the outside does not sink.
+      - id: D-21
+        name: Lip and groove
+        aka: aka tongue and groove
+        definition: A ridge on one half that fits a channel in the other. It lines up the two halves and helps seal the seam.
+      - id: D-22
+        name: Standoff
+        definition: A short post that holds a circuit board up off the floor of the case, leaving room for parts and solder joints beneath.
+      - id: D-23
+        name: Energy director
+        definition: A small ridge molded on one joint face. Ultrasonic vibration melts it first and welds the two halves together.
+      - id: D-24
+        name: Heat stake
+        definition: A plastic stud pushed through a hole in another part, then melted flat into a head. It rivets the parts together.
+  - title: Surfaces and edges
+    terms:
+      - id: D-25
+        name: G0 continuity
+        aka: aka position continuity
+        definition: Two curves meet at the same point but at an angle, so there is a corner. The fine lines show how tightly the curve bends.
+      - id: D-26
+        name: G1 continuity
+        aka: aka tangent continuity
+        definition: The curves meet at a point and head the same way, so the corner is gone. The bend still starts suddenly, so a reflection kinks.
+      - id: D-27
+        name: G2 continuity
+        aka: aka curvature continuity
+        definition: The curves also match in curvature, so the bend eases in with no jump. Reflections flow smoothly across the join.
+      - id: D-28
+        name: Character line
+        definition: A crisp crease running along a surface that gives the product its look. It catches light where the surface changes direction.
+      - id: D-29
+        name: Shut line
+        definition: The thin visible line where one panel or part of a product meets another. Designers draw it to run in a straight line around the form.
+      - id: D-30
+        name: Gap and flush
+        definition: The width of the gap between two panels, and whether their surfaces sit level. Even gaps and flush faces look well made.
+      - id: D-31
+        name: Texture
+        aka: aka grain
+        definition: A fine pattern etched into the mold so the part comes out matte or leathery. It hides marks and gives a better grip.
+      - id: D-32
+        name: Crown
+        definition: A slight outward bulge on a surface that would otherwise be flat. It keeps a large panel from looking dished.
+  - title: Product details
+    terms:
+      - id: D-33
+        name: Bezel
+        definition: The frame around a screen, lens or dial. It covers the edge of the glass and holds it in place.
+      - id: D-34
+        name: Finger scoop
+        definition: A curved dip cut into an edge so a fingertip can get under a lid or drawer to lift or pull it.
+      - id: D-35
+        name: Label recess
+        definition: A shallow pocket the exact size of a label. The label sits flush, so it is protected and can’t be picked at.
+      - id: D-36
+        name: Detent
+        definition: A small catch, often a spring-loaded ball dropping into a notch, that gives a click and holds a part in position.
+      - id: D-37
+        name: Vent slots
+        definition: Narrow openings that let air through, so the electronics inside can cool. Slots keep fingers and dust out.
+      - id: D-38
+        name: Grille
+        definition: A pattern of small holes that lets sound or air pass. It is the usual cover for a speaker or fan.
+      - id: D-39
+        name: Strain relief
+        definition: A flexible tapered boot where a cable meets a housing. It spreads the bending so the cable doesn’t kink or break.
+      - id: D-40
+        name: Rubber foot
+        definition: A soft pad on the underside that grips the surface, stops sliding and keeps hard plastic off the table.
+      - id: D-41
+        name: Grommet
+        definition: A soft ring that lines a hole in a panel. It protects a cable from the sharp edge and seals the opening.
+      - id: D-42
+        name: Button cap
+        definition: The part of a button you press. A wider flange behind the panel keeps it from falling out.
+      - id: D-43
+        name: Thumb wheel
+        definition: A small knurled wheel that pokes out of a slot so a thumb can turn it, as on a volume or dial control.
+      - id: D-44
+        name: Cable gland
+        definition: A fitting that passes a cable through a wall and grips and seals it. A threaded body is held by a nut.
+      - id: D-45
+        name: Overmold
+        aka: aka overmould (UK)
+        definition: A soft layer molded over a hard core, bonded to it. It gives grip and a cushioned feel without a separate part.
+      - id: D-46
+        name: Light pipe
+        definition: A clear plastic rod that carries light from a small LED on the board to a hole in the front panel.
+      - id: D-47
+        name: Lanyard loop
+        definition: A small eye on the edge of a product where a strap or cord is tied, so it can be carried or hung.
+      - id: D-48
+        name: Pin hinge
+        definition: Interleaved knuckles on the two parts with a pin through all of them. The simple, strong hinge for lids and doors.

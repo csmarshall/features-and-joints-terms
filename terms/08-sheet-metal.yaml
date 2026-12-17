@@ -1,0 +1,165 @@
+# Sheet Metal: sheet 08. Edit name, aka or definition. Keep the id. See CONTRIBUTING.md.
+sheet: Sheet Metal
+sections:
+  - title: Bends
+    terms:
+      - id: F-01
+        name: Bend
+        definition: A fold in sheet metal along a straight line. The flat sheet turns through an angle, with a short curved zone between the two flats.
+      - id: F-02
+        name: Bend radius
+        definition: The radius of the inside curve of a bend, set by the tooling. Too tight on thick or hard metal and the outside cracks.
+      - id: F-03
+        name: Neutral axis
+        aka: aka neutral line
+        definition: The line inside the thickness that neither stretches nor shortens in a bend. The flat length is worked out along it.
+      - id: F-04
+        name: K-factor
+        definition: How far the neutral axis sits from the inside face, divided by the thickness. Usually 0.3 to 0.5. It sets the flat length.
+      - id: F-05
+        name: Springback
+        aka: aka spring back
+        definition: The small amount a bend opens up when the forming force is released. Shops overbend a little to make up for it.
+      - id: F-06
+        name: Bend allowance
+        definition: The length of the neutral axis through a bend, from one tangent line to the other. Added to the straight lengths it gives the flat length.
+      - id: F-07
+        name: Bend deduction
+        definition: How much shorter the flat blank is than the flange lengths measured to the outside apex. Subtract it from their sum.
+      - id: F-08
+        name: Setback
+        aka: aka outside setback
+        definition: The distance from a bend’s tangent line to the apex where the outside faces meet. At 90° it equals inside radius plus thickness.
+  - title: Flanges, offsets & tabs
+    terms:
+      - id: F-09
+        name: Flange
+        definition: A strip of sheet bent up along an edge. It stiffens the edge and gives something to fasten or weld to.
+      - id: F-10
+        name: Return flange
+        definition: A short second flange turned back from the edge of the first, like the lip on a channel. It stiffens the edge further.
+      - id: F-11
+        name: Jog
+        aka: aka offset
+        definition: Two opposite bends that step the sheet to a new level, giving a Z profile. The flats on either side stay parallel.
+      - id: F-12
+        name: Joggle
+        definition: A jog small enough to be about one thickness, so the edge of one sheet can lap over another and sit flush.
+      - id: F-13
+        name: Bend relief
+        definition: A small notch cut at the end of a bend line. It lets the metal stretch there without tearing at the edge.
+      - id: F-14
+        name: Corner relief
+        definition: A cut-away where two bend lines meet at a corner, so the flanges can fold up without crowding or tearing.
+      - id: F-15
+        name: Tab
+        definition: A small projection left on the edge of a blank. It can be bent up as a lug or pushed through a slot in another part.
+      - id: F-16
+        name: Slot and tab
+        definition: A joint where tabs on one part pass through slots in another. It locates the parts exactly before they are welded or fastened.
+  - title: Hems & seams
+    terms:
+      - id: F-17
+        name: Open hem
+        definition: An edge folded back on itself with a gap left inside. It takes less force than a closed hem and still gives a stiff, safe edge.
+      - id: F-18
+        name: Closed hem
+        definition: An edge folded back and pressed flat against itself, with no gap. It stiffens the edge and hides the raw cut, but needs more force.
+      - id: F-19
+        name: Teardrop hem
+        definition: An edge folded around in a loop, with the end angled back to touch the sheet. It leaves a smooth rounded edge.
+      - id: F-20
+        name: Curl
+        definition: An edge rolled into a hollow ring. It removes the sharp edge and stiffens it; the same roll makes the knuckle of a hinge.
+      - id: F-21
+        name: Lap seam
+        definition: Two sheets overlapped and fastened, for example with rivets or spot welds. The simplest way to join sheet.
+      - id: F-22
+        name: Lock seam
+        definition: Two edges folded into hooks that interlock, then pressed flat. It joins sheets with no fasteners or welding.
+      - id: F-23
+        name: Standing seam
+        definition: Neighboring panels turned up at the edges and folded together into a raised rib. It sheds water and can hide the fasteners.
+      - id: F-24
+        name: Wired edge
+        definition: A sheet edge rolled around a wire. The wire stiffens the edge and leaves a smooth, rounded rim.
+  - title: Formed features
+    terms:
+      - id: F-25
+        name: Louver
+        definition: A slat pressed out of the sheet between two cuts. Air passes through the gap while the slat keeps out rain and line of sight.
+      - id: F-26
+        name: Lance
+        definition: A partial cut with the flap bent out of the sheet in the same stroke, so no metal is removed. It makes tabs and vents.
+      - id: F-27
+        name: Stiffening bead
+        definition: A long groove pressed into flat sheet. It makes a thin panel much stiffer without adding weight or thickness.
+      - id: F-28
+        name: Dimple
+        definition: A conical dent pressed around a hole so a flat-head screw or rivet can sit flush in thin sheet.
+      - id: F-29
+        name: Extruded hole
+        definition: A hole whose edge is drawn out into a short collar. The collar gives a screw thread or bearing a longer seat.
+      - id: F-30
+        name: Emboss
+        definition: A raised pattern or lettering pressed into the sheet. The back shows a matching hollow and the thickness stays the same.
+      - id: F-31
+        name: Corrugation
+        definition: A series of parallel waves formed in the sheet. It is stiff along the ridges but bends easily across them, as in roofing.
+      - id: F-32
+        name: Knockout
+        definition: A disc cut almost all the way around and held by small bridges. Strike it out to open a hole only where one is needed.
+  - title: Cutting & punching
+    terms:
+      - id: F-33
+        name: Die roll
+        aka: aka roll-over
+        definition: The rounded edge on the punch side of a cut, where the metal is dragged down before it shears. First zone of a sheared edge.
+      - id: F-34
+        name: Burnish zone
+        definition: The smooth, shiny band where the punch cut cleanly through the metal. It is the best-quality part of a sheared edge.
+      - id: F-35
+        name: Fracture zone
+        definition: The rougher, slightly slanted band where the metal tore apart instead of cutting. It follows the burnish zone.
+      - id: F-36
+        name: Burr
+        definition: The sharp raised lip on the exit side of a cut, where the metal tore free. It is usually removed by tumbling or filing.
+      - id: F-37
+        name: Slug
+        definition: The piece punched out of a hole. In piercing it is scrap that falls through the die and has to be cleared away.
+      - id: F-38
+        name: Pierce
+        aka: aka piercing
+        definition: Punching a hole through sheet with a punch and die. The punched-out slug is scrap.
+      - id: F-39
+        name: Blank
+        definition: The flat piece cut from sheet stock, ready to be formed. The metal left behind is the scrap web.
+      - id: F-40
+        name: Nibbling
+        definition: Cutting a contour as a row of small overlapping punch strokes. Any shape can be cut with a simple tool; the edge is scalloped.
+  - title: Flat pattern
+    terms:
+      - id: F-41
+        name: Flat pattern
+        definition: The part unfolded into one flat shape, with the length of each bend allowed for. This is what gets cut from the sheet.
+      - id: F-42
+        name: Bend line
+        definition: The line on a flat pattern where the sheet will be folded. Usually drawn dashed, with the bend direction and angle noted.
+      - id: F-43
+        name: Bend tangent line
+        definition: Where a bend’s curve begins and ends, as a straight line across the sheet. Flange lengths and setbacks are measured from it.
+      - id: F-44
+        name: Grain direction
+        definition: The direction the sheet was rolled at the mill. A bend across the grain is less likely to crack than one along it.
+      - id: F-45
+        name: Minimum flange
+        definition: The shortest flange a press brake can form cleanly. Four times the thickness is a common rule; shorter ones need another method.
+      - id: F-46
+        name: Hole to edge
+        definition: The gap between a hole’s edge and the edge of the sheet. If it is too small the metal can bulge or tear there.
+      - id: F-47
+        name: Hole to bend
+        definition: The gap between a hole’s edge and a bend line. Holes closer than about four thicknesses can stretch into ovals when bent.
+      - id: F-48
+        name: Nesting
+        definition: Laying out many flat patterns on one sheet so as little as possible is wasted. The offcut is scrap.

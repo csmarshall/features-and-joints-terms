@@ -1,0 +1,172 @@
+# Woodworking: sheet 02. Edit name, aka or definition. Keep the id. See CONTRIBUTING.md.
+sheet: Woodworking
+sections:
+  - title: Woodworking joints
+    terms:
+      - id: W-01
+        name: Butt joint
+        definition: "The simplest joint: one square-cut end placed against another piece and fastened. Weak on glue alone."
+      - id: W-02
+        name: Miter
+        aka: also spelled mitre
+        definition: Two pieces cut at matching angles, usually 45°, to form a corner with no end grain showing.
+      - id: W-03
+        name: Lock miter
+        definition: A miter with an interlocking step cut by a special router bit. It aligns itself and adds glue area.
+      - id: W-04
+        name: Coped joint
+        definition: One molding is cut to the profile of the other and butts over it. Inside corners stay tight where a miter would open.
+      - id: W-05
+        name: Edge joint
+        definition: Boards glued edge to edge into a wider panel. The edges are jointed straight and square so the seam disappears.
+      - id: W-06
+        name: Breadboard end
+        definition: A cross-piece on the end of a tabletop. It keeps the top flat while still letting it move across the grain.
+      - id: W-07
+        name: Bow-tie key
+        aka: aka butterfly, dutchman
+        definition: An inlaid key that spans a crack or seam to stop it opening. Often left showing on slab tables.
+      - id: W-08
+        name: Scarf joint
+        definition: Two boards joined end to end with long matching bevels, giving a big glue surface. Used for long beams and spars.
+      - id: W-09
+        name: Half-lap
+        definition: Half the thickness is removed from each piece so they overlap flush.
+      - id: W-10
+        name: Cross lap
+        definition: Both pieces are notched halfway through where they cross, so they sit flush in one plane.
+      - id: W-11
+        name: Birdsmouth
+        definition: A notch in a rafter that sits on the wall plate. The seat carries the load and the plumb cut hugs the wall.
+      - id: W-12
+        name: Rabbet joint
+        aka: also spelled rebate
+        definition: One board sits in an L-shaped recess cut along the other’s edge or end. Common for cabinet backs and boxes.
+      - id: W-13
+        name: Shiplap
+        definition: Boards with opposite rabbets that overlap. Sheds water and hides gaps as the boards move.
+      - id: W-14
+        name: Dado
+        aka: called a housing in the UK
+        definition: A square channel cut across the grain to hold a shelf. Run with the grain, it’s a groove.
+      - id: W-15
+        name: Stopped dado
+        aka: aka blind dado
+        definition: A dado that ends before the front edge, so the slot is hidden. The shelf is notched to fit around it.
+      - id: W-16
+        name: Tongue & groove
+        definition: A ridge along one board’s edge fits a channel in the next. Used for flooring and paneling.
+      - id: W-17
+        name: Frame and panel
+        aka: stiles, rails, panel
+        definition: A panel held loose in grooves so it can swell and shrink. Stiles are the uprights; rails run between them.
+      - id: W-18
+        name: Spline joint
+        definition: A thin strip glued into matching slots across a joint, adding glue area and keeping the faces aligned.
+      - id: W-19
+        name: Box joint
+        aka: aka finger joint
+        definition: Interlocking square fingers on two board ends. A dovetail joint uses angled pins and tails instead.
+      - id: W-20
+        name: Dovetail joint
+        aka: through, half-blind, sliding
+        definition: Flared tails on one board lock into pins on the other. Resists pulling apart; the classic drawer joint.
+      - id: W-21
+        name: Half-blind dovetail
+        definition: Dovetails that show on only one face, leaving the front clean. The standard joint for drawer fronts.
+      - id: W-22
+        name: Sliding dovetail
+        aka: aka dovetail dado; tapered sliding dovetail
+        definition: A dovetail tongue slides into a matching slot. In the tapered version the slot narrows, so it slides freely until the last inch, then locks tight.
+      - id: W-23
+        name: Mortise & tenon
+        aka: also spelled mortice
+        definition: A projecting tongue (tenon) on one piece fits a rectangular hole (mortise) in the other.
+      - id: W-24
+        name: Blind mortise
+        aka: aka stopped mortise
+        definition: A mortise that stops inside the wood, so the joint can’t be seen from the far side.
+      - id: W-25
+        name: Bridle joint
+        aka: aka open mortise
+        definition: Like a mortise and tenon, but the slot runs out the end of the piece so the joint is open on three sides.
+      - id: W-26
+        name: Haunched tenon
+        definition: A tenon with a short stub at its edge that fills the end of a panel groove and resists twisting.
+      - id: W-27
+        name: Wedged tenon
+        definition: A through tenon spread tight by wedges driven into saw kerfs, in a mortise flared on the outside.
+      - id: W-28
+        name: Tusk tenon
+        aka: aka keyed or wedged through tenon
+        definition: A long tenon passes right through and is locked by a removable wedge, so the joint can be taken apart.
+      - id: W-29
+        name: Loose tenon
+        aka: aka floating tenon, Domino
+        definition: Both pieces get a mortise, and a separate tenon is glued into the pair.
+      - id: W-30
+        name: Drawbore
+        aka: aka drawbored tenon
+        definition: The peg hole in the tenon is drilled slightly closer to the shoulder, so driving the peg pulls the joint tight.
+      - id: W-31
+        name: Dowel joint
+        definition: Round pins glued into matching holes in both pieces to align and strengthen a butt joint.
+      - id: W-32
+        name: Biscuit joint
+        aka: aka plate joint
+        definition: A football-shaped wafer of compressed wood glued into matching slots cut by a biscuit joiner. Mainly for alignment.
+  - title: Cuts, holes & shop terms
+    terms:
+      - id: W-33
+        name: Kerf
+        definition: The slot a saw blade leaves, as wide as the blade’s teeth. Also the material lost to the cut.
+      - id: W-34
+        name: Groove
+        definition: A square channel that runs with the grain. The same cut across the grain is a dado.
+      - id: W-35
+        name: Pilot hole
+        definition: A small hole that guides the screw and keeps the wood from splitting. The top board gets a wider clearance hole.
+      - id: W-36
+        name: Pocket hole
+        definition: An angled, stepped hole drilled with a jig so a screw can pull one board tight against another.
+      - id: W-37
+        name: Wood plug
+        definition: A short cylinder glued over a counterbored screw to hide it. Cut it from matching wood and line up the grain.
+      - id: W-38
+        name: Grain directions
+        aka: face, edge, end
+        definition: Face grain is the broad surface, edge grain the narrow side, end grain the cut ends. End grain glues poorly.
+      - id: W-39
+        name: Toe-nailing
+        aka: aka skew-nailing (UK)
+        definition: Driving a nail at an angle through the end of one board into another. The usual way to fix a stud to its plate.
+      - id: W-40
+        name: French cleat
+        definition: Two strips beveled at 45° that hook together, one on the wall and one on the cabinet. Easy to lift off and move.
+  - title: Router profiles
+    terms:
+      - id: W-41
+        name: Roundover
+        definition: A convex quarter-round on an edge. The most common router profile; softens edges for hands and finish.
+      - id: W-42
+        name: Cove
+        definition: A concave quarter-circle cut into an edge. The reverse of a roundover.
+      - id: W-43
+        name: Ogee
+        definition: An S-shaped curve combining a roundover and a cove. Classic on tabletops and moldings.
+      - id: W-44
+        name: Bead
+        definition: A rounded bead with a small groove (quirk) beside it, used to dress an edge or hide a seam.
+      - id: W-45
+        name: Ovolo
+        definition: A quarter-round set between two small flat steps, which molding makers call fillets. Common on window sash and frame edges.
+      - id: W-46
+        name: Thumbnail
+        definition: A broad, flattened convex curve, like the edge of a thumbnail. Common on tabletops and drawer fronts.
+      - id: W-47
+        name: V-groove
+        definition: A V-shaped channel cut into a face, for decoration, lettering, or to mimic a board seam.
+      - id: W-48
+        name: Core box
+        aka: aka flute
+        definition: A round-bottomed groove cut into a face, used for flutes and decorative channels.

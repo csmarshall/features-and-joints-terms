@@ -1,0 +1,21 @@
+name: Something is wrong
+description: A name, definition or drawing isn't right
+labels: [correction]
+body:
+  - type: input
+    id: card
+    attributes: { label: Card number, description: "Top left corner of the card, such as W-20", placeholder: W-20 }
+    validations: { required: true }
+  - type: dropdown
+    id: part
+    attributes: { label: What is wrong?, options: [The drawing, The name, The definition, The "also known as" line, Not sure] }
+    validations: { required: true }
+  - type: textarea
+    id: detail
+    attributes: { label: What should it be?, description: Describe the real part, or suggest better wording. }
+    validations: { required: true }
+  - type: input
+    id: source
+    attributes: { label: Source, description: "A link, a standard, or how you know (for example: 20 years as a machinist)" }
+  - type: markdown
+    attributes: { value: "If you suggest wording, the contribution terms in CONTRIBUTING.md apply." }

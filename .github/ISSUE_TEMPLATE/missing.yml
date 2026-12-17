@@ -1,0 +1,16 @@
+name: Missing term
+description: Something you would expect to find on a poster
+labels: [missing term]
+body:
+  - type: input
+    id: term
+    attributes: { label: What is it called?, description: Include other names if you know them. }
+    validations: { required: true }
+  - type: dropdown
+    id: sheet
+    attributes: { label: Which poster?, options: [Machining, Woodworking, Screws & Bolts, Nuts & Anchors, 3D Printing, Product Design, Stock & Sections, Sheet Metal, A new poster] }
+    validations: { required: true }
+  - type: textarea
+    id: why
+    attributes: { label: What is it, and why does it belong?, description: "If the sheet is full, which card would you swap out?" }
+    validations: { required: true }

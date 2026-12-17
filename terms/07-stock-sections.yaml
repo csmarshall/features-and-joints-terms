@@ -1,0 +1,192 @@
+# Stock & Sections: sheet 07. Edit name, aka or definition. Keep the id. See CONTRIBUTING.md.
+sheet: Stock & Sections
+sections:
+  - title: Bar & rod
+    terms:
+      - id: T-01
+        name: Round bar
+        definition: Solid round metal, sold by its diameter. The starting stock for shafts, pins and turned parts.
+      - id: T-02
+        name: Square bar
+        definition: Solid square metal, sold by the length of one side. Used for frames, gates and handles.
+      - id: T-03
+        name: Flat bar
+        definition: Solid rectangular strip, wider than it is thick, sold by width and thickness. Narrower than plate.
+      - id: T-04
+        name: Hex bar
+        definition: Solid six-sided bar, sold by the distance across opposite flats. Turned into nuts, bushings and fittings.
+      - id: T-05
+        name: Half-round bar
+        definition: Solid bar with one flat face and one curved face. A flat to sit on, or a curve to show.
+      - id: T-06
+        name: Octagon bar
+        definition: Solid eight-sided bar, sold across flats. Common for tool steel such as chisels and punches.
+      - id: T-07
+        name: Wire
+        aka: aka coiled wire
+        definition: Round metal drawn thin enough to coil. Sold on a coil or spool, by gauge or diameter.
+      - id: T-08
+        name: Rebar
+        aka: aka reinforcing bar
+        definition: "Steel bar with raised ribs so concrete grips it. Sized by number: #4 is 4/8 in (½ in) across."
+  - title: Structural shapes
+    terms:
+      - id: T-09
+        name: Angle
+        aka: aka angle iron, L-section
+        definition: Two legs at right angles, with a rounded inside corner. Sold by leg lengths and thickness, such as 4 × 4 × ½.
+      - id: T-10
+        name: Channel
+        aka: aka C-channel
+        definition: "A C-shaped section: one web with a flange at each edge. Rolled with tapered flanges, or with parallel ones."
+      - id: T-11
+        name: Tee
+        aka: aka T-bar
+        definition: A flange on top of a single stem. Rolled as a T, or made by cutting an I-beam down the middle.
+      - id: T-12
+        name: I-beam
+        aka: aka S-beam, standard beam
+        definition: A narrow, deep beam shaped like the letter I. The inner faces of its flanges slope, so they are thickest at the web.
+      - id: T-13
+        name: Wide-flange beam
+        aka: aka W-shape; UK universal beam
+        definition: An I-shaped beam with wide flanges whose faces are parallel. The usual steel beam and column in buildings.
+      - id: T-14
+        name: Z-section
+        aka: aka zee, Z purlin
+        definition: A Z-shaped section bent from sheet, with the two flanges pointing opposite ways. Used for roof purlins; they nest.
+      - id: T-15
+        name: Hat section
+        aka: aka hat channel, omega section
+        definition: A channel with its open side flanged outward, like a hat seen from the side. Used as furring and stiffeners.
+      - id: T-16
+        name: Strut channel
+        aka: aka metal framing channel
+        definition: A square channel with a slot along one face and lips turned inward. Hardware slides into the slot anywhere along it.
+  - title: Tube & pipe
+    terms:
+      - id: T-17
+        name: Round tube
+        definition: Hollow round section sold by its outside diameter and wall thickness. Pick it when the outside size has to fit.
+      - id: T-18
+        name: Square tube
+        aka: aka box section
+        definition: Hollow square section, sold by outside width and wall thickness. Its corners are rounded inside and out.
+      - id: T-19
+        name: Rectangular tube
+        aka: aka box section
+        definition: Hollow rectangle, sold by outside width, height and wall thickness. Stiffer on its tall side.
+      - id: T-20
+        name: Oval tube
+        aka: aka elliptical tube
+        definition: Hollow tube with an elliptical section, stiffer one way than the other. Used in furniture and handrails.
+      - id: T-21
+        name: Pipe
+        definition: Hollow round section named by nominal size, not by a measured diameter. NPS 1 pipe measures 1.315 in outside.
+      - id: T-22
+        name: Heavy-wall pipe
+        aka: aka Schedule 80
+        definition: Pipe with the same outside diameter but a thicker wall, so a smaller bore. It takes more pressure.
+      - id: T-23
+        name: Conduit
+        aka: aka EMT
+        definition: Thin-wall steel tube that carries electrical wires. Trade size ½ is 0.706 in outside, so the name is not a measurement.
+      - id: T-24
+        name: Corrugated pipe
+        definition: Flexible plastic pipe with ribs around its outside, for drains and cable. The ribs add strength with little plastic.
+  - title: Sheet & plate
+    terms:
+      - id: T-25
+        name: Sheet
+        definition: Thin flat metal, under about ¼ in (6 mm). Sold by gauge, where a higher number means thinner.
+      - id: T-26
+        name: Plate
+        definition: Flat metal thicker than sheet, from about ¼ in (6 mm) up. Sold by thickness; used for structure and machined parts.
+      - id: T-27
+        name: Tread plate
+        aka: aka checker plate, diamond plate; UK chequer plate
+        definition: Plate with raised lugs on one face, set in alternating directions, for grip. Used for floors and steps.
+      - id: T-28
+        name: Perforated sheet
+        aka: aka perforated metal
+        definition: Sheet punched with a regular pattern of holes, often round. It lets air, light and liquid through.
+      - id: T-29
+        name: Corrugated sheet
+        aka: aka corrugated iron
+        definition: Sheet pressed into parallel waves. The waves make thin metal stiff along its length. Used for roofing and cladding.
+      - id: T-30
+        name: Woven wire cloth
+        aka: aka woven wire mesh
+        definition: Wires woven over and under each other like cloth. Sold by wires per inch and wire size. Used for screens and sieves.
+      - id: T-31
+        name: Welded wire mesh
+        aka: aka welded wire fabric
+        definition: Straight wires laid in a square grid and welded where they cross. Stiff and flat; used for fencing and concrete reinforcement.
+      - id: T-32
+        name: Expanded metal
+        definition: Sheet slit and stretched into a mesh of diamond openings, with no waste. Used for grilles, floors and plaster lath.
+  - title: Wood & panels
+    terms:
+      - id: T-33
+        name: Dimensional lumber
+        aka: aka construction lumber
+        definition: Softwood sawn and planed to standard sizes. A 2×4 is named for its rough size and measures 1½ × 3½ in.
+      - id: T-34
+        name: Plywood
+        definition: Thin wood layers glued with the grain of each turned 90° from the last. The edge shows the stack of plies.
+      - id: T-35
+        name: MDF
+        aka: aka medium-density fiberboard, UK fibreboard
+        definition: Fine wood fiber pressed with glue into a smooth, even board with no grain. Edges and faces machine cleanly.
+      - id: T-36
+        name: Particleboard
+        aka: aka chipboard
+        definition: Wood chips and shavings pressed with glue. The edge shows coarse flecks, and it crumbles where screws bite.
+      - id: T-37
+        name: OSB
+        aka: aka oriented strand board
+        definition: Large wood strands pressed in layers, each layer aligned across the next. The surface shows the strands.
+      - id: T-38
+        name: Hardboard
+        aka: aka high-density fiberboard
+        definition: Thin, hard board of pressed wood fiber, smooth on one face and textured on the other. Used for backs and templates.
+      - id: T-39
+        name: Dowel
+        aka: aka dowel rod
+        definition: Smooth round wooden rod, sold by diameter in set lengths. Used for pegs, handles and joints.
+      - id: T-40
+        name: Live-edge slab
+        aka: aka natural-edge slab
+        definition: A thick board sawn from the trunk with the tree’s natural edge left on one or both sides. Used for tabletops and benches.
+  - title: Extrusions & plastic
+    terms:
+      - id: T-41
+        name: Plastic sheet
+        aka: aka acrylic sheet
+        definition: Flat plastic such as acrylic or polycarbonate, often with a peel-off film on each face. Cut and drilled like wood.
+      - id: T-42
+        name: Twin-wall sheet
+        aka: aka multiwall sheet
+        definition: Plastic sheet with two thin skins joined by ribs, so it is stiff and light. Used for greenhouses and signs.
+      - id: T-43
+        name: H-channel
+        aka: aka panel joiner
+        definition: An H-shaped strip with a slot at each end. It slides over the edges of two panels to join them in a straight line.
+      - id: T-44
+        name: Filament spool
+        definition: Thin plastic wire wound on a reel for a 3D printer. Sold by diameter, 1.75 or 2.85 mm, and by weight.
+      - id: T-45
+        name: T-slot extrusion
+        aka: aka aluminum profile, 2020 profile
+        definition: Aluminum bar with a T-shaped slot down each face. Nuts slide in anywhere, so frames bolt together with no drilling.
+      - id: T-46
+        name: U-channel
+        aka: aka extruded channel
+        definition: Square-cornered channel with parallel sides, extruded from aluminum or plastic. Sold by width, height and wall.
+      - id: T-47
+        name: Heat-sink extrusion
+        aka: aka finned extrusion
+        definition: Aluminum bar with a row of thin fins. The fins give a large surface to carry heat away from electronics.
+      - id: T-48
+        name: Slotted angle
+        definition: Angle punched with rows of slots along each leg. Bolted together to build shelves and racks.

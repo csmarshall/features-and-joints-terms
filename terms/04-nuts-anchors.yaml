@@ -1,0 +1,154 @@
+# Nuts & Anchors: sheet 04. Edit name, aka or definition. Keep the id. See CONTRIBUTING.md.
+sheet: Nuts & Anchors
+sections:
+  - title: Nuts & washers
+    terms:
+      - id: N-01
+        name: Hex nut
+        definition: The standard six-sided nut. Sized by its thread (M8, 5/16-18) and turned with a wrench across the flats.
+      - id: N-02
+        name: Nylon-insert lock nut
+        aka: aka Nyloc
+        definition: A nylon collar grips the bolt threads, so the nut resists vibration. Replace it once removed in critical joints.
+      - id: N-03
+        name: Flange nut
+        aka: aka serrated flange nut
+        definition: A hex nut with a built-in washer face that spreads the load. Serrated versions bite in to resist loosening.
+      - id: N-04
+        name: Jam nut
+        definition: A thin nut tightened hard against a standard nut, so the two lock each other on the thread.
+      - id: N-05
+        name: Wing nut
+        aka: aka butterfly nut
+        definition: Two flat wings let it be turned by hand, for parts that get adjusted or removed often.
+      - id: N-06
+        name: Acorn nut
+        aka: aka cap nut
+        definition: A domed nut that covers the bolt end, protecting the threads and keeping the sharp end away from hands.
+      - id: N-07
+        name: Castle nut
+        aka: aka castellated nut
+        definition: Slots across the top line up with a hole in the bolt; a cotter pin through both locks it. Common on axles.
+      - id: N-08
+        name: Coupling nut
+        aka: aka extension nut
+        definition: A long nut that joins two threaded rods or bolts end to end.
+      - id: N-09
+        name: Flat washer
+        definition: A plain ring that spreads load under a nut or head and protects the surface. SAE washers are narrower than USS.
+      - id: N-10
+        name: Fender washer
+        aka: aka penny washer (UK)
+        definition: A flat washer with a much larger outside diameter, for thin sheet or soft material.
+      - id: N-11
+        name: Split lock washer
+        aka: aka helical spring washer
+        definition: A split, twisted ring that acts as a spring under the nut. In vibration tests it does little to stop a joint loosening.
+      - id: N-12
+        name: External tooth lock washer
+        aka: aka star washer
+        definition: Twisted teeth on the outer edge bite into the nut and the part. Also used to make an electrical ground.
+      - id: N-13
+        name: Internal tooth lock washer
+        definition: Teeth on the inner edge, so they stay hidden under small screw heads.
+      - id: N-14
+        name: Belleville washer
+        aka: aka disc spring
+        definition: A cone-shaped disc that acts as a stiff spring, keeping a joint tight as parts expand or settle. Shown in section.
+      - id: N-15
+        name: Wave washer
+        definition: A wavy ring that adds light spring force to take up end play, as in bearing preload. Shown from the side.
+      - id: N-16
+        name: Wedge-lock washer
+        aka: aka Nord-Lock
+        definition: A bonded pair with cam faces between them. Loosening makes the cams ride up, which adds tension instead.
+  - title: Pins, rivets & inserts
+    terms:
+      - id: N-17
+        name: Dowel pin
+        definition: A hardened, precision-ground pin pressed into reamed holes to locate two parts exactly.
+      - id: N-18
+        name: Roll pin
+        aka: aka spring pin
+        definition: A rolled steel tube with a slit, squeezed into a slightly smaller hole and held by spring force.
+      - id: N-19
+        name: Cotter pin
+        aka: aka split pin
+        definition: A doubled wire pushed through a hole and bent open to secure a castle nut or clevis pin.
+      - id: N-20
+        name: Clevis pin
+        definition: A headed pin with a cross hole for a cotter pin. Forms the hinge between a clevis and a rod end.
+      - id: N-21
+        name: Taper pin
+        definition: A pin with a slight taper (1:48 on the standard pin), driven into a reamed taper hole for a tight fit that can still be knocked out.
+      - id: N-22
+        name: Hitch pin clip
+        aka: aka R-clip
+        definition: A spring wire shaped like an R. The straight leg goes through a hole in a pin; the curved leg grips the outside.
+      - id: N-23
+        name: Retaining ring
+        aka: aka snap ring, circlip
+        definition: A spring-steel ring that snaps into a groove on a shaft to hold a bearing or gear. Installed with ring pliers.
+      - id: N-24
+        name: E-clip
+        definition: An open retaining ring pushed sideways into a shaft groove; no pliers needed. For light end loads.
+      - id: N-25
+        name: Solid rivet
+        definition: A plain pin with one head; the tail is hammered or squeezed into a second head. The standard aircraft fastener.
+      - id: N-26
+        name: Blind rivet
+        aka: aka pop rivet
+        definition: "Set from one side: pulling the mandrel swells the far end, then the mandrel snaps off."
+      - id: N-27
+        name: Rivet nut
+        aka: aka rivnut
+        definition: A threaded rivet that collapses behind thin sheet, leaving solid threads where tapping isn’t possible.
+      - id: N-28
+        name: Heat-set insert
+        definition: A knurled brass insert pressed into plastic with a hot tip. The plastic melts into the knurls and sets.
+      - id: N-29
+        name: Helical insert
+        aka: aka Helicoil
+        definition: A coil of diamond-section wire set into a tapped hole to repair stripped threads or reinforce soft metal.
+      - id: N-30
+        name: Threaded insert
+        definition: Coarse outer threads screw into wood or MDF, giving machine-screw threads for knock-down furniture.
+      - id: N-31
+        name: T-nut
+        aka: aka tee nut
+        definition: A flanged barrel nut driven into the back of a board; prongs bite into the wood. Not the nut that slides in a T-slot.
+      - id: N-32
+        name: Self-clinching nut
+        aka: aka PEM nut
+        definition: Pressed into sheet metal so the sheet flows into a groove on its shank, leaving a permanent thread.
+  - title: Anchors & furniture hardware
+    terms:
+      - id: N-33
+        name: Toggle bolt
+        aka: aka butterfly toggle
+        definition: Spring-loaded wings fold to pass through a hole in drywall, then open behind it to spread the load.
+      - id: N-34
+        name: Hollow-wall anchor
+        aka: aka Molly bolt
+        definition: A slotted metal sleeve whose legs fold out behind the wall as the screw tightens. The screw can be removed and refitted.
+      - id: N-35
+        name: Wall anchor
+        aka: aka plastic plug
+        definition: A ribbed plastic sleeve that spreads as a screw is driven in, gripping the hole in drywall or masonry.
+      - id: N-36
+        name: Wedge anchor
+        definition: A stud with an expansion clip. Tightening the nut pulls a cone into the clip, wedging it against the concrete.
+      - id: N-37
+        name: Sleeve anchor
+        definition: Tightening the nut pulls a cone into a split sleeve, pressing it against the hole. Works in concrete, brick and block.
+      - id: N-38
+        name: Drop-in anchor
+        definition: An internally threaded sleeve set flush in concrete. A setting tool drives in a plug that spreads the split end.
+      - id: N-39
+        name: Concrete screw
+        aka: aka Tapcon
+        definition: A hardened screw that cuts its own threads in a pre-drilled hole in concrete or brick.
+      - id: N-40
+        name: Barrel nut
+        aka: aka cross dowel
+        definition: A cylinder with a threaded hole through its side, set in a cross-drilled hole. Joins knock-down furniture with a long bolt.

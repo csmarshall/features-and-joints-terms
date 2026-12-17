@@ -1,0 +1,174 @@
+# 3D Printing: sheet 05. Edit name, aka or definition. Keep the id. See CONTRIBUTING.md.
+sheet: 3D Printing
+sections:
+  - title: Inside a print
+    terms:
+      - id: P-01
+        name: Layer height
+        definition: How thick each printed layer is. Thin layers look smoother and take longer.
+      - id: P-02
+        name: Line width
+        aka: aka extrusion width
+        definition: How wide the nozzle lays each line. Usually a little more than the nozzle hole.
+      - id: P-03
+        name: Perimeter
+        aka: aka wall, shell
+        definition: The outline loops that form the outside of a part. More walls usually add more strength than more infill.
+      - id: P-04
+        name: Top and bottom skin
+        aka: aka solid layers
+        definition: The solid layers that close off the top and bottom of a part over the sparse infill.
+      - id: P-05
+        name: Infill
+        definition: The pattern printed inside a part. It supports the top surface and saves plastic over printing solid.
+      - id: P-06
+        name: Infill density
+        definition: How much of the inside is filled. 10 to 20% is enough for display pieces; everyday parts use 20 to 40%. 100% is solid.
+      - id: P-07
+        name: Seam
+        aka: aka Z-seam
+        definition: Where each layer’s outline starts and stops. It shows as a line of small bumps up the side.
+      - id: P-08
+        name: First layer
+        definition: The layer pressed onto the build plate. If it doesn’t stick evenly, the rest of the print usually fails.
+  - title: Infill patterns
+    terms:
+      - id: P-09
+        name: Rectilinear
+        aka: aka lines
+        definition: Parallel lines that switch direction on the next layer. Fast and simple.
+      - id: P-10
+        name: Grid
+        definition: Crossing lines in every layer. Strong and quick, but the nozzle can catch where lines cross.
+      - id: P-11
+        name: Triangles
+        definition: Lines in three directions. Stiff when pushed from the side.
+      - id: P-12
+        name: Honeycomb
+        aka: aka hexagonal
+        definition: Six-sided cells. Strong for its weight, but slower to print.
+      - id: P-13
+        name: Cubic
+        definition: Cubes standing on a corner, so the pattern shifts every layer. About equally strong in all directions.
+      - id: P-14
+        name: Gyroid
+        definition: Smooth waves that change with each layer. Even strength in every direction, with no crossing lines.
+      - id: P-15
+        name: Concentric
+        definition: Loops that follow the outline inward. Good for flexible parts.
+      - id: P-16
+        name: Lightning
+        definition: Branches that grow only where a top surface needs holding up. Uses very little plastic and adds little strength.
+  - title: Overhangs, supports & bed adhesion
+    terms:
+      - id: P-17
+        name: Overhang
+        definition: A surface that leans out over nothing. Most printers manage about 45° before it needs support.
+      - id: P-18
+        name: Bridge
+        definition: Lines stretched through the air between two supports. Fast cooling keeps them from sagging.
+      - id: P-19
+        name: Support
+        aka: aka normal or grid support
+        definition: Throwaway columns printed under an overhang and broken off afterward.
+      - id: P-20
+        name: Tree support
+        aka: aka organic support
+        definition: Branching supports that grow up around the part. They use less plastic and touch fewer places.
+      - id: P-21
+        name: Support interface
+        definition: A few dense layers between the support and the part. They leave a smoother surface underneath.
+      - id: P-22
+        name: Skirt
+        definition: A loop drawn around the part without touching it. It gets plastic flowing before the print starts.
+      - id: P-23
+        name: Brim
+        definition: Flat loops joined to the edge of the first layer. They hold down corners that might lift; trim them off after.
+      - id: P-24
+        name: Raft
+        definition: A thick throwaway base printed under the whole part. Helps on uneven plates and with plastics that warp.
+  - title: Print defects
+    terms:
+      - id: P-25
+        name: Stringing
+        aka: aka oozing
+        definition: Fine hairs left as the nozzle travels across a gap. Retraction, drier filament or less heat helps.
+      - id: P-26
+        name: Warping
+        definition: Corners curl up off the plate as the plastic cools and shrinks. A warm bed and a brim help.
+      - id: P-27
+        name: Elephant foot
+        definition: The lowest layers squash outward and leave a lip at the base. Caused by a nozzle set too low or a bed too hot.
+      - id: P-28
+        name: Ringing
+        aka: aka ghosting
+        definition: Faint ripples beside a sharp corner, from the machine shaking after a fast turn.
+      - id: P-29
+        name: Layer shift
+        definition: The upper part of a print jumps sideways, after a belt slips or the nozzle hits something.
+      - id: P-30
+        name: Under-extrusion
+        definition: Gaps and thin lines because too little plastic came out. Often a clog or slipping filament.
+      - id: P-31
+        name: Delamination
+        aka: aka layer separation
+        definition: Layers split apart because they didn’t bond. Common when the plastic is too cool or in a draft.
+      - id: P-32
+        name: Pillowing
+        definition: Bumps and holes in the top surface where it sagged into the infill. Add top layers and more cooling.
+  - title: Designing for print
+    terms:
+      - id: P-33
+        name: Teardrop hole
+        definition: A sideways hole with a pointed top, so it prints without support. A round one would sag at the top.
+      - id: P-34
+        name: Bottom chamfer
+        definition: A 45° cut along the bottom edge. It hides elephant foot and, unlike a rounded edge, needs no support.
+      - id: P-35
+        name: Sacrificial bridge
+        aka: aka membrane
+        definition: One thin layer printed across a hole so the layers above have something to sit on. Drill or cut it out after.
+      - id: P-36
+        name: Print-in-place gap
+        aka: aka clearance
+        definition: Space left between moving parts so they print already assembled without fusing. Often 0.2 to 0.4 mm.
+      - id: P-37
+        name: Captive nut
+        aka: aka nut trap
+        definition: A hexagonal pocket that holds a standard nut, so it can’t turn when you drive the screw.
+      - id: P-38
+        name: Snap fit
+        definition: A springy arm with a hook that bends to pass an edge, then clicks behind it.
+      - id: P-39
+        name: Living hinge
+        definition: A thin strip that bends instead of a separate hinge. Print it flat, in a plastic that flexes without cracking.
+      - id: P-40
+        name: Layer orientation
+        definition: Prints split most easily between layers. Turn the part so the load runs along the layers, not across them.
+  - title: The machine
+    terms:
+      - id: P-41
+        name: Hot end
+        definition: "The assembly that melts filament and pushes it out: heat sink, heat break, heater block and nozzle."
+      - id: P-42
+        name: Nozzle
+        definition: The replaceable brass or steel tip. 0.4 mm is the usual hole size.
+      - id: P-43
+        name: Heat break
+        definition: A thin-walled tube between the hot block and the cool heat sink. It keeps filament solid until the last moment.
+      - id: P-44
+        name: Direct drive
+        definition: The extruder sits right on the hot end. The short path gives good control and suits flexible filament.
+      - id: P-45
+        name: Bowden
+        definition: The extruder sits on the frame and pushes filament through a tube. The moving head is lighter, but response is slower.
+      - id: P-46
+        name: Build plate
+        aka: aka bed
+        definition: The surface the part is printed on. Often heated, with a removable spring-steel sheet.
+      - id: P-47
+        name: Bed slinger
+        definition: A printer whose bed slides back and forth while the head moves side to side. Simple, but tall parts can wobble.
+      - id: P-48
+        name: CoreXY
+        definition: Two fixed motors and two crossed belts move the head in X and Y. The motors stay put, so it can run fast.
