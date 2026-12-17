@@ -16,7 +16,7 @@ for (const f of fs.readdirSync('terms').filter((n) => n.endsWith('.yaml')).sort(
     const label = t.id ?? t.name;
     for (const k of Object.keys(t)) if (!['id', 'name', 'aka', 'definition'].includes(k)) say(label, `unknown field "${k}"`);
     for (const k of ['name', 'definition']) if (typeof t[k] !== 'string' || !t[k].trim()) say(label, `${k} is missing`);
-    for (const k of ['name', 'aka', 'definition']) if (typeof t[k] === 'string' && /[<>"`\u0000-\u001f\u007f\u200b-\u200f\u2028-\u202e\u2066-\u2069]/.test(t[k])) say(label, `${k} can't contain <, >, double quotes, backticks or hidden characters`);
+    for (const k of ['name', 'aka', 'definition']) if (typeof t[k] === 'string' && /[<>"`\u0000-\u001f\u007f-\u009f\u200b-\u200f\u2028-\u202e\u2066-\u2069]/.test(t[k])) say(label, `${k} can't contain <, >, double quotes, backticks or hidden characters`);
     if (t.id) {
       if (!new RegExp(`^${PREFIX[f.slice(0, 2)]}-\\d{2}$`).test(t.id)) say(t.id, 'this id does not belong on this sheet');
       if (seen.has(t.id)) say(t.id, `id already used in ${seen.get(t.id)}`);
